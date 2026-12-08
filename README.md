@@ -200,37 +200,35 @@ npm run dev
                          └──────────────┬───────────────┘
                                         │
                                         ▼
-                         ┌──────────────────────────────┐
-                         │       FastAPI Backend        │
-                         │                              │
-                         │ REST APIs                    │
-                         │ • /api/predict               │
-                         │ • /api/compare               │
-                         │ • /api/msp-accuracy          │
-                         │ • /api/branches              │
-                         │ • /api/brands                │
-                         │ • /api/models                │
-                         └──────────────┬───────────────┘
-                                        │
-                                  JSON / REST
-                                        │
-                                        ▼
-                 ┌────────────────────────────────────────────┐
-                 │          React + Vite Frontend             │
-                 │                                            │
-                 │  ┌────────────┐ ┌────────────┐             │
-                 │  │ Prediction │ │    Model   │             │
-                 │  │ Dashboard  │ │ Comparison │             │
-                 │  └────────────┘ └────────────┘             │
-                 │                                            │
-                 │  ┌──────────────────────────────────────┐  │
-                 │  │          MSP Accuracy Dashboard      │  │
-                 │  │  Actual vs Predicted • Error Metrics │  │
-                 │  └──────────────────────────────────────┘  │
-                 │                                            │
-                 │              Chart.js Visualization        │
-                 └────────────────────────────────────────────┘
-
+                     ┌────────────────────────────────────────┐
+                     │           Shuffling Engine             │
+                     │                                        │
+                     │  • Inventory Redistribution            │
+                     │  • Stock Balancing                     │
+                     │  • Demand-Based Allocation             │
+                     └───────────────────┬────────────────────┘
+                                         │
+                                         ▼
+                     ┌────────────────────────────────────────┐
+                     │              OTB Engine                │
+                     │                                        │
+                     │  • Available Inventory Budget          │
+                     │  • Planned Purchases                   │
+                     │  • Current Stock Evaluation            │
+                     │  • Open-to-Buy Calculation             │
+                     └───────────────────┬────────────────────┘
+                                         │
+                                         ▼
+                     ┌────────────────────────────────────────┐
+                     │          Lookalike Pipeline            │
+                     │                                        │
+                     │  • Product Attribute Matching          │
+                     │  • Brand  Similarity                   │
+                     │  • Price Similarity                    │
+                     │  • Sales Pattern Similarity            │
+                     │  • Similar store Identification        │
+                     └───────────────────-────────────────────┘
+                           
 ## File Priority
 
 The backend searches for a data file in this order:
