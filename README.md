@@ -177,7 +177,6 @@ npm run dev
                     │  Statistical Models                    │
                     │  • Median + DOW                        │
                     │  • SMA / WMA                           │
-                    │  • ETS / Holt / Holt-Winters           │
                     │  • Seasonal Naive                      │
                     │  •Same-Weekday Avg                     │
                     │                                        │
